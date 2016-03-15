@@ -17,6 +17,9 @@
   * [Repo](https://github.com/ACME-OUI/acme-web-fe)
   * [Wiki](https://github.com/ACME-OUI/acme-web-fe/wiki)
   * [Issues](https://github.com/ACME-OUI/acme-web-fe/issues)
+  * [2013 Use Cases](https://docs.google.com/document/d/19pzJBXSFLyASslfQkIPsmBF6d14eKQfZdoQHhLHKAoo/edit)
+  * [2013 Testbed Slides](https://docs.google.com/file/d/0B8587oQP4ve6QW5wb3NLLUhJUTA/edit)
+
 * Deployment
   * [ORNL](http://acme-web-fe.ornl.gov)
   * [LLNL](http://acme-devel.llnl.gov)
@@ -29,6 +32,7 @@
   * [Repo](https://github.com/ACME-OUI/acme-poller)
   * [Wiki](https://github.com/ACME-OUI/acme-poller/wiki)
   * [Issues](https://github.com/ACME-OUI/acme-poller/issues)
+  * [2016 Google Doc](https://docs.google.com/document/d/1teInp6YhlqN8TFsNezoM594QbXbw9QuoBIFXutWn1JE/edit?ts=56cb6fb7#heading=h.7ns0bn5kyj1l)
 
 ## CDATWeb
 * Docs
