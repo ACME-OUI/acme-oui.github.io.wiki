@@ -3,7 +3,7 @@
 
 ## ACME Viewer
 * Docs
-  * [RoadMap](https://github.com/ACME-OUI/acme-viewer/wiki/RoadMap) (TODO)
+  * [RoadMap](https://github.com/ACME-OUI/acme-viewer/wiki/RoadMap)
   * [Repo](https://github.com/ACME-OUI/acme-viewer)
   * [Wiki](https://github.com/ACME-OUI/acme-viewer/wiki)
   * [Issues](https://github.com/ACME-OUI/acme-viewer/issues)
